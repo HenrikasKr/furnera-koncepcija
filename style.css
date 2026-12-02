@@ -785,3 +785,12 @@ section[id] {
     animation: none;
   }
 }
+/* CONCEPT */
+.concept{
+  background:#151412;
+  color:#bfb6a8;
+  font-size:12px;
+  text-align:center;
+  padding:6px 12px;
+  letter-spacing:.04em;
+}
